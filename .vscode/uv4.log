@@ -1,0 +1,7 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\download\keil5\ARM\ARMCC\Bin'
+Build target 'printf'
+compiling main.c...
+linking...
+Program Size: Code=3812 RO-data=612 RW-data=56 ZI-data=1632  
+".\Objects\print.axf" - 0 Error(s), 0 Warning(s).
+Build Time Elapsed:  00:00:00
