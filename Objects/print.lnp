@@ -1,0 +1,15 @@
+--cpu=Cortex-M4.fp.sp
+".\objects\at32m412_416_clock.o"
+".\objects\at32m412_416_int.o"
+".\objects\main.o"
+".\objects\at32m412_416_board.o"
+".\objects\at32m412_416_crm.o"
+".\objects\at32m412_416_gpio.o"
+".\objects\at32m412_416_misc.o"
+".\objects\at32m412_416_usart.o"
+".\objects\system_at32m412_416.o"
+".\objects\startup_at32m412_416.o"
+--strict --scatter ".\Objects\print.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Listings\print.map" -o .\Objects\print.axf
