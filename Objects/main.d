@@ -1,6 +1,6 @@
 .\objects\main.o: src\main.c
-.\objects\main.o: .\at32m412_416_board\at32m412_416_board.h
-.\objects\main.o: D:\download\keil5\ARM\ARMCC\Bin\..\include\stdio.h
+.\objects\main.o: .\inc\at32m412_416_conf.h
+.\objects\main.o: .\libraries\drivers\inc\at32m412_416_adc.h
 .\objects\main.o: .\libraries\cmsis\cm4\device_support\at32m412_416.h
 .\objects\main.o: .\libraries\cmsis\cm4\core_support\core_cm4.h
 .\objects\main.o: D:\download\keil5\ARM\ARMCC\Bin\..\include\stdint.h
@@ -11,8 +11,6 @@
 .\objects\main.o: .\libraries\cmsis\cm4\device_support\system_at32m412_416.h
 .\objects\main.o: .\libraries\drivers\inc\at32m412_416_def.h
 .\objects\main.o: .\inc\at32m412_416_conf.h
-.\objects\main.o: .\libraries\drivers\inc\at32m412_416_adc.h
-.\objects\main.o: .\libraries\cmsis\cm4\device_support\at32m412_416.h
 .\objects\main.o: .\libraries\drivers\inc\at32m412_416_can.h
 .\objects\main.o: .\libraries\drivers\inc\at32m412_416_cmp.h
 .\objects\main.o: .\libraries\drivers\inc\at32m412_416_crc.h
@@ -34,4 +32,4 @@
 .\objects\main.o: .\libraries\drivers\inc\at32m412_416_usart.h
 .\objects\main.o: .\libraries\drivers\inc\at32m412_416_wwdt.h
 .\objects\main.o: .\libraries\drivers\inc\at32m412_416_wdt.h
-.\objects\main.o: .\inc\at32m412_416_clock.h
+.\objects\main.o: D:\download\keil5\ARM\ARMCC\Bin\..\include\stdio.h

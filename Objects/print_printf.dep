@@ -68,9 +68,9 @@ I (.\libraries\drivers\inc\at32m412_416_tmr.h)(0x692832F0)
 I (.\libraries\drivers\inc\at32m412_416_usart.h)(0x692832F0)
 I (.\libraries\drivers\inc\at32m412_416_wwdt.h)(0x692832F0)
 I (.\libraries\drivers\inc\at32m412_416_wdt.h)(0x692832F0)
-F (.\src\main.c)(0x69C01488)(-c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\libraries\drivers\inc -I .\libraries\cmsis\cm4\core_support -I .\libraries\cmsis\cm4\device_support -I .\inc -I .\at32m412_416_board-ID:\download\keil5_packs\ArteryTek\AT32M412_416_DFP\2.0.4\Device\Include-ID:\download\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="533" -DAT32M412CBT7 -DAT32M412CBT7 -DUSE_STDPERIPH_DRIVER -DAT_START_M412_V1-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
-I (.\at32m412_416_board\at32m412_416_board.h)(0x692832F0)
-I (D:\download\keil5\ARM\ARMCC\include\stdio.h)(0x5E8E2EB2)
+F (.\src\main.c)(0x69C01703)(-c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\libraries\drivers\inc -I .\libraries\cmsis\cm4\core_support -I .\libraries\cmsis\cm4\device_support -I .\inc -I .\at32m412_416_board-ID:\download\keil5_packs\ArteryTek\AT32M412_416_DFP\2.0.4\Device\Include-ID:\download\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="533" -DAT32M412CBT7 -DAT32M412CBT7 -DUSE_STDPERIPH_DRIVER -DAT_START_M412_V1-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (.\inc\at32m412_416_conf.h)(0x69203A5B)
+I (.\libraries\drivers\inc\at32m412_416_adc.h)(0x692832F0)
 I (.\libraries\cmsis\cm4\device_support\at32m412_416.h)(0x692832F0)
 I (.\libraries\cmsis\cm4\core_support\core_cm4.h)(0x692832F0)
 I (D:\download\keil5\ARM\ARMCC\include\stdint.h)(0x5E8E2EB2)
@@ -80,8 +80,6 @@ I (.\libraries\cmsis\cm4\core_support\cmsis_armcc.h)(0x692832F0)
 I (.\libraries\cmsis\cm4\core_support\mpu_armv7.h)(0x692832F0)
 I (.\libraries\cmsis\cm4\device_support\system_at32m412_416.h)(0x692832F0)
 I (.\libraries\drivers\inc\at32m412_416_def.h)(0x692832F0)
-I (.\inc\at32m412_416_conf.h)(0x69203A5B)
-I (.\libraries\drivers\inc\at32m412_416_adc.h)(0x692832F0)
 I (.\libraries\drivers\inc\at32m412_416_can.h)(0x692832F0)
 I (.\libraries\drivers\inc\at32m412_416_cmp.h)(0x692832F0)
 I (.\libraries\drivers\inc\at32m412_416_crc.h)(0x692832F0)
@@ -103,7 +101,7 @@ I (.\libraries\drivers\inc\at32m412_416_tmr.h)(0x692832F0)
 I (.\libraries\drivers\inc\at32m412_416_usart.h)(0x692832F0)
 I (.\libraries\drivers\inc\at32m412_416_wwdt.h)(0x692832F0)
 I (.\libraries\drivers\inc\at32m412_416_wdt.h)(0x692832F0)
-I (.\inc\at32m412_416_clock.h)(0x69203A5B)
+I (D:\download\keil5\ARM\ARMCC\include\stdio.h)(0x5E8E2EB2)
 F (.\at32m412_416_board\at32m412_416_board.c)(0x692832F0)(-c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\libraries\drivers\inc -I .\libraries\cmsis\cm4\core_support -I .\libraries\cmsis\cm4\device_support -I .\inc -I .\at32m412_416_board-ID:\download\keil5_packs\ArteryTek\AT32M412_416_DFP\2.0.4\Device\Include-ID:\download\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="533" -DAT32M412CBT7 -DAT32M412CBT7 -DUSE_STDPERIPH_DRIVER -DAT_START_M412_V1-o .\objects\at32m412_416_board.o --omf_browse .\objects\at32m412_416_board.crf --depend .\objects\at32m412_416_board.d)
 I (at32m412_416_board\at32m412_416_board.h)(0x692832F0)
 I (D:\download\keil5\ARM\ARMCC\include\stdio.h)(0x5E8E2EB2)
@@ -306,4 +304,4 @@ I (.\libraries\drivers\inc\at32m412_416_usart.h)(0x692832F0)
 I (.\libraries\drivers\inc\at32m412_416_wwdt.h)(0x692832F0)
 I (.\libraries\drivers\inc\at32m412_416_wdt.h)(0x692832F0)
 F (.\libraries\cmsis\cm4\device_support\startup\mdk\startup_at32m412_416.s)(0x692832F0)(--cpu Cortex-M4.fp.sp -g --apcs=interwork -ID:\download\keil5_packs\ArteryTek\AT32M412_416_DFP\2.0.4\Device\Include-ID:\download\keil5\ARM\CMSIS\Include--pd "__UVISION_VERSION SETA 533" --pd "AT32M412CBT7 SETA 1"--list .\listings\startup_at32m412_416.lst --xref -o .\objects\startup_at32m412_416.o --depend .\objects\startup_at32m412_416.d)
-F (.\readme.txt)(0x69203A5B)()
+F (.\readme.txt)(0x69C0163A)()

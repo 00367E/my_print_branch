@@ -1,12 +1,8 @@
-/**
-  **************************************************************************
-  * @file     readme.txt 
-  * @brief    readme
-  **************************************************************************
-  */
-
-  this demo is based on the at-start board, in this demo, shows how to retarget
-  the c library printf function to the usart. this implementation output the printf
-  message on the hyperterminal using usart1. using pa9 to transmit data(printf).
-
-  for more detailed information. please refer to the application note document AN0099.
+| XWD1003 引脚 | AT32M412 引脚 | 方向   | 备注 |
+|--------------|---------------|--------|------|
+| RST          | PA0           | 输出   | 高电平 = 接收模式（默认） |
+| DIN          | PA1           | 输出   | 数据输入（发送时使用） |
+| DOUT         | PA2           | 输入   | 数据输出（接收时使用） |
+| FADJ         | -             | -      | 接 **36KΩ** 电阻到 GND（固定载波 2MHz） |
+| VCC          | -             | -      | 接 5V（3~5.5V 均可） |
+| GND / EP     | -             | -      | 共地 |
